@@ -1,0 +1,20 @@
+{
+  "name": "stcrestclient",
+  "package": "stcrestclient",
+  "version": "1.0.0",
+  "title": "مكتبة stcrestclient — مكتبة stcrestclient للغة APL للغة APL",
+  "description": "مكتبة stcrestclient للغة APL. كلمات عربية للغة APL تلف حزمة stcrestclient.",
+  "entry": "stcrestclient_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "stcrestclient"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "stcrestclient"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-stcrestclient"
+}
